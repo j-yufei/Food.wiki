@@ -6,3 +6,4 @@ Welcome to My Food wiki!
 * 好吃的伦敦切尔西小面包【chelsea buns 】[Link](http://bbs.wenxuecity.com/bread/1000194.html)
 * 水果饼干／FRUITCAKE COOKIES [link](http://members.wenxuecity.com/myblog/48821/201212/29890.html)
 * 毛毛妈厨房】-【椒盐牛舌饼】柔软易做的【晚餐小面包】[link](http://blog.wenxuecity.com/myblog/9747/201403/20685.html)
+* 蔓越莓cheese 面包 [link](http://bbs.wenxuecity.com/cooking/1386626.html)
