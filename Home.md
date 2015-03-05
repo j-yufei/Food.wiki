@@ -7,4 +7,5 @@ Welcome to My Food wiki!
 * 熊猫媳妇的博客[Link](http://members.wenxuecity.com/myblog/48821/85644.html)
 
 * 好吃的伦敦切尔西小面包【chelsea buns 】[Link](http://bbs.wenxuecity.com/bread/1000194.html)
+* 水果饼干／FRUITCAKE COOKIES [link](http://members.wenxuecity.com/myblog/48821/201212/29890.html)
 
