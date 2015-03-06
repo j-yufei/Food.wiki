@@ -7,3 +7,4 @@ Welcome to My Food wiki!
 * 水果饼干／FRUITCAKE COOKIES [link](http://members.wenxuecity.com/myblog/48821/201212/29890.html)
 * 毛毛妈厨房】-【椒盐牛舌饼】柔软易做的【晚餐小面包】[link](http://blog.wenxuecity.com/myblog/9747/201403/20685.html)
 * 蔓越莓cheese 面包 [link](http://bbs.wenxuecity.com/cooking/1386626.html)
+* 面包机烤面包的改良方子 [link](http://bbs.wenxuecity.com/breadmaker/1302172.html)
