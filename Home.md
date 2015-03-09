@@ -9,4 +9,4 @@ Welcome to My Food wiki!
 * 蔓越莓cheese 面包 [link](http://bbs.wenxuecity.com/cooking/1386626.html)
 * 面包机烤面包的改良方子 [link](http://bbs.wenxuecity.com/breadmaker/1302172.html)
 * Eupho Cafe 爱在厨房 [link](http://blog.wenxuecity.com/myblog/7724/38288.html)
-* 恬芬妮的温馨客栈 http://blog.wenxuecity.com/myblog/2494/200801/22971.html
+* 恬芬妮的温馨客栈 [link](http://blog.wenxuecity.com/myblog/2494/200801/22971.html)
