@@ -11,3 +11,4 @@ Welcome to My Food wiki!
 * Eupho Cafe 爱在厨房 [link](http://blog.wenxuecity.com/myblog/7724/38288.html)
 * 恬芬妮的温馨客栈 [link](http://blog.wenxuecity.com/myblog/2494/200801/22971.html)
 * 让你的家干净,再干净一些…… 非常有用 [link](http://bbs.wenxuecity.com/myhouse/4575227.html)
+* 杏仁脆片（Almond Tuile)[link](http://blog.wenxuecity.com/myblog/22841/201412/27155.html)
