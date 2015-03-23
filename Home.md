@@ -12,3 +12,4 @@ Welcome to My Food wiki!
 * 恬芬妮的温馨客栈 [link](http://blog.wenxuecity.com/myblog/2494/200801/22971.html)
 * 让你的家干净,再干净一些…… 非常有用 [link](http://bbs.wenxuecity.com/myhouse/4575227.html)
 * 杏仁脆片（Almond Tuile)[link](http://blog.wenxuecity.com/myblog/22841/201412/27155.html)
+* 普通食材治花粉过敏 [link](http://bbs.wenxuecity.com/cooking/1389766.html)
