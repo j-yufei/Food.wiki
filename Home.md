@@ -14,3 +14,4 @@ Welcome to My Food wiki!
 * 杏仁脆片（Almond Tuile)[link](http://blog.wenxuecity.com/myblog/22841/201412/27155.html)
 * 普通食材治花粉过敏 [link](http://bbs.wenxuecity.com/cooking/1389766.html)
 * 【Lucy学厨】[link](http://blog.wenxuecity.com/myoverview/37633/)
+* 20 种饼的做法 [link](http://bbs.wenxuecity.com/cooking/1393286.html)
