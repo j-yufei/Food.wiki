@@ -15,3 +15,4 @@ Welcome to My Food wiki!
 * 普通食材治花粉过敏 [link](http://bbs.wenxuecity.com/cooking/1389766.html)
 * 【Lucy学厨】[link](http://blog.wenxuecity.com/myoverview/37633/)
 * 20 种饼的做法 [link](http://bbs.wenxuecity.com/cooking/1393286.html)
+* 蜜三刀的味久斋 [link](http://www.misandao.net/)
