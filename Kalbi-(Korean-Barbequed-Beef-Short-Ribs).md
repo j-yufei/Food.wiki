@@ -1,15 +1,15 @@
 Ingredients
-5 pounds Korean style beef short ribs*
-1 cup brown sugar, packed
-1 cup soy sauce
-1/2 cup water
-1/4 cup mirin (rice wine)
-1 small onion, peeled and finely grated
-1 small Asian pear, peeled and finely grated
-4 tablespoons minced garlic
-2 tablespoons dark sesame oil
-1/4 teaspoon black pepper
-2 green onions, thinly sliced (optional)
+* 5 pounds Korean style beef short ribs*
+* 1 cup brown sugar, packed
+* 1 cup soy sauce
+* 1/2 cup water
+* 1/4 cup mirin (rice wine)
+* 1 small onion, peeled and finely grated
+* 1 small Asian pear, peeled and finely grated
+* 4 tablespoons minced garlic
+* 2 tablespoons dark sesame oil
+* 1/4 teaspoon black pepper
+* 2 green onions, thinly sliced (optional)
 Preparation:
 ADD CHECKED ITEMS TO GROCERY LIST
 Directions
