@@ -10,9 +10,10 @@ Ingredients
 * 2 tablespoons dark sesame oil
 * 1/4 teaspoon black pepper
 * 2 green onions, thinly sliced (optional)
-Preparation:
+
+## Preparation:
 ADD CHECKED ITEMS TO GROCERY LIST
-Directions
+## Directions
 Watch how to make this recipe.
 Sprinkle brown sugar over beef and mix well to evenly coat. Let sit at room temperature for 10 minutes while preparing marinade. In a bowl, whisk together remaining ingredients. Transfer beef into a large sealable freezer bag (you may need 2). Add marinade, press out excess air from bags, and seal. Turn bag over several times to ensure beef is evenly coated. Refrigerate for at least 4 hours but preferably overnight.
 
