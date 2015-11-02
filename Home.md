@@ -20,3 +20,4 @@ Welcome to My Food wiki!
 * [23 Budget-Friendly Pork Chop Recipes](http://www.buzzfeed.com/melissaharrison/pork-chop-recipes#.qcDGrledk)
 * 椰蓉面包 [link](http://bbs.wenxuecity.com/bread/1318696.html)
 * 烤虾仁韭菜馅饼 [link](http://bbs.wenxuecity.com/cooking/1400158.html)
+* 快手油条 [link](http://bbs.wenxuecity.com/twistedcruller/1429028.html)
