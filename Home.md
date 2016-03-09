@@ -22,3 +22,4 @@ Welcome to My Food wiki!
 * 烤虾仁韭菜馅饼 [link](http://bbs.wenxuecity.com/cooking/1400158.html)
 * 快手油条 [link](http://bbs.wenxuecity.com/twistedcruller/1429028.html)
 * 烤排骨 [link](http://blog.wenxuecity.com/myblog/8549/201104/6994.html)
+* 红酒炖牛肉 Boeuf Bourguignon [link](http://bbs.wenxuecity.com/beef/1457049.html)
