@@ -23,3 +23,5 @@ Welcome to My Food wiki!
 * 快手油条 [link](http://bbs.wenxuecity.com/twistedcruller/1429028.html)
 * 烤排骨 [link](http://blog.wenxuecity.com/myblog/8549/201104/6994.html)
 * 红酒炖牛肉 Boeuf Bourguignon [link](http://bbs.wenxuecity.com/beef/1457049.html)
+* 肉丸意大利面条和蒜茸面包 [link](http://www.wenxuecity.com/blog/201605/2494/910204.html)
+* 杏仁蛋糕 [link](http://blog.wenxuecity.com/myblog/53193/201605/907600.html)
