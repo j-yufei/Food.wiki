@@ -25,3 +25,4 @@ Welcome to My Food wiki!
 * 红酒炖牛肉 Boeuf Bourguignon [link](http://bbs.wenxuecity.com/beef/1457049.html)
 * 肉丸意大利面条和蒜茸面包 [link](http://www.wenxuecity.com/blog/201605/2494/910204.html)
 * 杏仁蛋糕 [link](http://blog.wenxuecity.com/myblog/53193/201605/907600.html)
+* chicken breast: https://iwashyoudry.com/oven-baked-chicken-breast-recipe/
