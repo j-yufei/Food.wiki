@@ -1,10 +1,11 @@
 JUICY OVEN BAKED CHICKEN BREAST RECIPE
 Let your chicken breast rest for at least 5 minutes under foil before slicing.
-★★★★★4.9 from 29 reviews
+
 This ultra juicy Oven Baked Chicken Breast Recipe only takes a few minutes of prep, resulting in tender, juicy chicken breast every time!
 
-Author: ShawnPrep Time: 5Cook Time: 20Total Time: 25 minutesYield: 4 to 6 1xCategory: DinnerMethod: BakedCuisine: American
-SCALE 1x2x3x
+Author: ShawnPrep Time: 5Cook Time: 20Total Time: 25 minutes
+Yield: 4 to 6 1xCategory: DinnerMethod: BakedCuisine: American
+
 INGREDIENTS
 * 4 (7 to 8 oz) boneless, skinless chicken breasts
 * 2 tsp olive oil
